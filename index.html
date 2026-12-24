@@ -8,7 +8,8 @@
 .menu{display:flex;gap:20px;align-items:center;padding:17px 24px;font-size:19px;cursor:pointer}.menu span{color:#e30613;font-size:28px;width:34px;text-align:center}
 .player{text-align:center;padding:30px 20px}.player img{width:220px;height:220px;border-radius:28px;box-shadow:0 8px 30px #0004}.play{width:86px;height:86px;border-radius:50%;border:0;background:#e30613;color:#fff;font-size:38px;margin:24px}.wave{font-size:30px;color:#e30613;letter-spacing:4px}
 .btn{padding:14px 22px;margin:8px;border:1px solid #e30613;color:#e30613;background:#fff;border-radius:24px;font-size:17px}
-</style></head><body><div class="phone">
+</style></head><link rel="manifest" href="manifest.json"><meta name="theme-color" content="#111111"><link rel="apple-touch-icon" href="icon-192.png"><script>if('serviceWorker' in navigator){navigator.serviceWorker.register('sw.js')}</script>
+<body><div class="phone">
 <section id="p-kenh" class="page on"><div class="top"><div class="tab on" id="t-all" onclick="filterFav(false)">▦ Tất cả</div><div class="tab" id="t-fav" onclick="filterFav(true)">♥ Yêu thích</div><div class="search" onclick="toggleQ()">⌕</div></div><input id="q" placeholder="Tìm đài, tỉnh..." oninput="render()"><div id="list"></div></section>
 <section id="p-nghe" class="page"><div class="player"><img id="pimg"><h2 id="pname">Chọn một đài</h2><p id="psub"></p><div class="wave" id="wave">▁▃▅▇▅▃▁</div><br><button class="btn" onclick="step(-1)">⏮</button><button class="play" id="play" onclick="togglePlay()">▶</button><button class="btn" onclick="step(1)">⏭</button></div></section>
 <section id="p-ghi" class="page"><div class="head"><h1>Đã ghi</h1></div><p style="padding:20px">Chưa có bản ghi nào.</p></section>
